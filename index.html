@@ -7,53 +7,54 @@
 <title>Hriday Adhikari</title>
 <meta name="description" content="Hriday Adhikari — software engineer, independent builder and visual storyteller.">
 <style>
-:root{--paper:#ffffff;--ink:#173b70;--muted:#45658f;--line:#d9e5f3;--blue:#165dcc;--red:#165dcc;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+:root{--paper:#ffffff;--ink:#173b70;--muted:#45658f;--line:#d9e5f3;--blue:#165dcc;--red:#165dcc;--serif:Inter,Arial,sans-serif;--sans:Inter,Arial,sans-serif;--mono:"Space Mono",monospace}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background-color:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.58}
 a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
 header{height:47px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 10px;position:sticky;top:0;background:rgba(255,255,255,.97);z-index:5}
-.brand{font:italic bold 17px var(--serif);color:var(--ink)}
-.menu-button{border:0;background:none;font-size:18px;color:#555;cursor:pointer}
+.brand{font:700 16px var(--sans);color:var(--ink)}
+.menu-button{font-family:var(--mono);border:0;background:none;font-size:18px;color:#555;cursor:pointer}
 .menu{display:none;position:absolute;right:10px;top:43px;background:#fff;border:1px solid var(--line);padding:12px 18px;box-shadow:0 5px 20px #0001}
 .menu.open{display:grid;gap:10px}.menu a{color:var(--ink);font-size:13px}
 main{max-width:1120px;margin:auto;padding:0 10px}
 .grid-paper{background-image:linear-gradient(to right,rgba(38,104,190,.10) 1px,transparent 1px),linear-gradient(to bottom,rgba(38,104,190,.10) 1px,transparent 1px);background-size:140px 140px;background-position:center top}
 .intro{padding:31px 0 28px}
-.bio-layout{display:grid;grid-template-columns:minmax(0,650px) 210px;gap:28px;align-items:start}
-h1{font:italic 600 29px/1.2 var(--serif);letter-spacing:-.4px;margin:0 0 13px}
-.tagline{font:italic bold 18px/1.45 var(--serif);color:var(--red);margin:0 0 17px;max-width:560px}
+.bio-layout{display:block;max-width:760px}
+h1{font:800 29px/1.2 var(--sans);letter-spacing:-.4px;margin:0 0 13px}
+.tagline{font:700 16px/1.5 var(--sans);color:var(--red);margin:0 0 17px;max-width:560px}
 .bio p{font-size:13px;line-height:1.58;color:#294d7c;margin:0 0 14px}
 .bio strong{color:#173b70}
-.portrait{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center;border-radius:20px;margin-top:205px;background:#e8f0fb;display:block}
-.portrait-fallback{width:100%;aspect-ratio:4/5;border-radius:20px;margin-top:205px;background:#e8f0fb;display:grid;place-items:center;color:#5276a5;font:italic 42px var(--serif)}
+.portrait{width:116px;height:142px;aspect-ratio:auto;object-fit:cover;object-position:center;border-radius:14px;margin:0 0 22px;background:#e8f0fb;display:block;border:1px solid #d9e5f3}
+.portrait-fallback{width:116px;height:142px;border-radius:14px;margin:0 0 22px;background:#e8f0fb;display:grid;place-items:center;color:#5276a5;font:700 30px var(--sans)}
 .socials{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0 0}
-.socials a{display:inline-flex;align-items:center;gap:6px;border:1px solid #cbdcf0;border-radius:5px;background:#ffffff;color:#294d7c;padding:5px 9px;font-size:11px;font-weight:bold;box-shadow:0 1px 2px #0000000a}
-h2{font:italic bold 21px/1.3 var(--serif);margin:25px 0 2px}
+.socials a{font-family:var(--mono);display:inline-flex;align-items:center;gap:6px;border:1px solid #cbdcf0;border-radius:5px;background:#ffffff;color:#294d7c;padding:5px 9px;font-size:11px;font-weight:bold;box-shadow:0 1px 2px #0000000a}
+h2{font:700 21px/1.3 var(--sans);margin:25px 0 2px}
 .sub{font-size:12px;color:#6683a9;margin:0 0 19px}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
 .card{min-width:0;min-height:145px;padding:14px 15px 10px;border:1px solid #d5e2f1;border-radius:8px;background:#ffffff;box-shadow:0 3px 9px #0000000a;display:flex;flex-direction:column;color:var(--ink)}
 .card:hover{box-shadow:0 5px 15px #00000012;text-decoration:none}
 .card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:7px}
-.label{font-size:9px;letter-spacing:.06em;color:#6683a9;background:#edf4fc;padding:3px 6px}
-.num{font:12px var(--serif);font-weight:bold;color:var(--red)}
+.label{font-family:var(--mono);font-size:9px;letter-spacing:.06em;color:#6683a9;background:#edf4fc;padding:3px 6px}
+.num{font:12px var(--mono);font-weight:bold;color:var(--red)}
 .card h3{font-size:15px;margin:0 0 5px}
 .card p{font-size:11px;line-height:1.5;color:#5d789c;margin:0 0 12px}
-.card-bottom{border-top:1px solid #e6eef8;margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;color:#5d789c;font:11px var(--serif)}
+.card-bottom{font-family:var(--mono);border-top:1px solid #e6eef8;margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;color:#5d789c;font:11px var(--serif)}
 .details{padding:22px 0 0}
 .details h2{margin-top:10px}
-.project{display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:12px}
+.project{font-family:var(--sans);display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:12px}
 .project strong{font-size:12px}.project p{margin:2px 0 0;color:#4f6d94}
-footer{border-top:1px solid var(--line);margin-top:28px;padding:18px 0 30px;color:#6683a9;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer{font-family:var(--mono);border-top:1px solid var(--line);margin-top:28px;padding:18px 0 30px;color:#6683a9;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(min-width:800px){.intro{padding-top:38px}.bio-layout{grid-template-columns:minmax(0,680px) 225px;gap:40px}.bio p{font-size:14px}.tagline{font-size:20px}.cards{gap:18px}.card{min-height:155px;padding:16px 18px 12px}}
 @media(max-width:560px){
  main{padding:0 6px}
  .intro{padding-top:27px}
- .bio-layout{grid-template-columns:minmax(0,1fr) 112px;gap:9px}
+ .bio-layout{display:block}
  h1{font-size:27px}
  .tagline{font-size:15.5px;line-height:1.42}
- .bio p{font-size:11px;line-height:1.48;margin-bottom:11px}
- .portrait,.portrait-fallback{margin-top:250px;border-radius:15px}
+ .bio p{font-size:13px;line-height:1.58;margin-bottom:11px}
+ .portrait,.portrait-fallback{margin:0 0 18px;border-radius:14px}
  .socials{gap:4px;margin-top:14px}
  .socials a{font-size:9px;padding:4px 6px}
  h2{font-size:19px;margin-top:24px}
@@ -65,7 +66,7 @@ footer{border-top:1px solid var(--line);margin-top:28px;padding:18px 0 30px;colo
  .card-bottom{font-size:9px}
  .project{grid-template-columns:95px minmax(0,1fr);gap:8px}
 }
-@media(max-width:365px){.bio-layout{grid-template-columns:minmax(0,1fr) 92px}.portrait,.portrait-fallback{margin-top:270px}.bio p{font-size:10.5px}.cards{grid-template-columns:1fr}}
+@media(max-width:365px){.bio-layout{display:block}.portrait,.portrait-fallback{margin:0 0 18px}.bio p{font-size:12px}.cards{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -78,6 +79,7 @@ footer{border-top:1px solid var(--line);margin-top:28px;padding:18px 0 30px;colo
 <section class="intro" id="about">
 <div class="bio-layout">
 <div class="bio">
+<img class="portrait portrait-top" src="https://avatars.githubusercontent.com/u/146981930?s=400&amp;v=4" alt="Hriday Adhikari">
 <h1>Hey, I am Hriday</h1>
 <div class="tagline">software engineering, independent products, visual stories, always learning.</div>
 <p>I am a software engineer interested in building useful products and understanding how technology works under the hood. My interests span <strong>backend engineering, web technologies, databases, and applied AI</strong>.</p>
@@ -86,7 +88,7 @@ footer{border-top:1px solid var(--line);margin-top:28px;padding:18px 0 30px;colo
 <p>Outside engineering, I spend time with <strong>photography, filmmaking, and visual storytelling</strong>. I am part of <a href="#streets">Streets of Tripura</a>, a creative community documenting the places and people around us.</p>
 <p>I like documenting what I learn, sharing useful things, and staying curious about ideas beyond my immediate field.</p>
 </div>
-<img class="portrait" src="https://avatars.githubusercontent.com/u/146981930?s=400&amp;v=4" alt="Hriday Adhikari">
+
 </div>
 <div class="socials">
 <a href="https://www.youtube.com/" target="_blank" rel="noreferrer">▣ YouTube</a>
